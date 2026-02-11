@@ -1,0 +1,30 @@
+
+
+
+# The main branch - will stay clean. The clean version of the software.
+The main branch is what the user gets. There should be no completed or untested stuff on it
+
+
+# Merging branches - each functionality is made and tested within its own branch. ONce its complet it can be merged into the main and the branch will b
+
+
+
+why branches?
+- isolation of changes
+- prevent interference between different tasks
+- main branch kept clean from uncompleted functionalities
+
+
+tips
+- use branches for functionalities not person
+- keep your functionalities small. Split them up
+- Dont wait with merging once youre done
+
+
+What will we do?
+- create a branch 
+switch to branch
+make a change
+and commit
+push to github
+merge branch into main
